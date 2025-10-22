@@ -8,6 +8,7 @@
 |[HU003](https://github.com/migueltovarb/ISWDISENO202502-2Nicki0m/issues/3)|Recuperar Contraseña|
 |[HU004](https://github.com/migueltovarb/ISWDISENO202502-2Nicki0m/issues/4)|Gestión de Direcciones de Envío|
 |[HU005](https://github.com/migueltovarb/ISWDISENO202502-2Nicki0m/issues/5)|Historial de Pedidos|
+|[HU019](https://github.com/migueltovarb/ISWDISENO202502-2Nicki0m/issues/19)|Cerrar Sesión|
 
 
 ## Módulo 2: Menú y Carrito
