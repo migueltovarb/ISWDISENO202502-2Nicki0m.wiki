@@ -28,7 +28,7 @@ El sistema debe proteger la información sensible cuando el cliente realiza un p
 * Entorno: Durante la confirmación de compra.
 * Artefacto afectado: Módulo de pago.
 * Respuesta esperada: Los datos se envían por una pasarela segura y no se almacenan en la base de datos del sistema.
-* Criterio de evaluación: Ninguna información de tarjeta queda guardada localmente.
+* Criterio de evaluación: El pago debe completarse en menos de 5 segundos y no debe existir ningún registro de los datos de tarjeta en la base de datos o archivos locales.
 
 ## EC003 Continuidad del servicio
 **Atributo de calidad:** Disponibilidad
@@ -43,7 +43,7 @@ El sistema debe seguir funcionando aunque haya un fallo temporal en la conexión
 * Entorno: Durante el uso normal del sistema.
 * Artefacto afectado: Backend del sistema.
 * Respuesta esperada: El sistema muestra un mensaje de error claro y permite reintentar el pedido sin perder los datos del carrito.
-* Criterio de evaluación: El usuario puede recuperar su pedido después de reconectarse.
+* Criterio de evaluación: El sistema debe recuperar el pedido en menos de 10 segundos después de restablecer la conexión.
 
 ## EC004 Facilidad de uso
 **Atributo de calidad:** Usabilidad
@@ -51,7 +51,7 @@ El sistema debe seguir funcionando aunque haya un fallo temporal en la conexión
 **Descripción**
 El sistema debe ser fácil de entender para que cualquier cliente pueda realizar un pedido sin ayuda.
 
-Escenario
+**Escenario**
 
 * Fuente del estímulo: Cliente nuevo.
 * Estímulo: Entra al sistema y realiza un pedido por primera vez.
@@ -73,4 +73,4 @@ El sistema debe permitir actualizar el menú o corregir errores sin afectar los 
 * Entorno: En funcionamiento normal del sistema.
 * Artefacto afectado: Módulo de administración.
 * Respuesta esperada: Los cambios en el menú se guardan correctamente sin interrumpir pedidos ya iniciados.
-* Criterio de evaluación: Ningún pedido activo se cancela ni se pierde información.
+* Criterio de evaluación: ≥ 99 % de los pedidos activos deben conservar correctamente toda su información durante la actualización.
